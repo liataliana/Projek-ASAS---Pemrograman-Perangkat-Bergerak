@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="category_array">
+        <item>Makanan</item>
+        <item>Minuman</item>
+        <item>Kandang</item>
+        <item>Mainan</item>
+        <item>Kesehatan</item>
+        <item>Aksesoris</item>
+        <item>Perawatan</item>
+        <item>Lainnya</item>
+    </string-array>
+
+    <string-array name="icon_array">
+        <item>🐶 Anjing (Dog)</item>
+        <item>🐱 Kucing (Cat)</item>
+        <item>🐦 Burung (Bird)</item>
+        <item>🐟 Ikan (Fish)</item>
+        <item>🐰 Kelinci (Rabbit)</item>
+        <item>🐹 Hamster (Hamster)</item>
+        <item>🐢 Kura-kura (Turtle)</item>
+        <item>🐍 Ular (Snake)</item>
+        <item>🐸 Katak (Frog)</item>
+        <item>🐴 Kuda (Horse)</item>
+        <item>🦜 Parkit (Parrot)</item>
+        <item>🦎 Kadal (Lizard)</item>
+        <item>🐭 Tikus (Mouse)</item>
+        <item>🐙 Gurita (Octopus)</item>
+        <item>🐝 Lebah (Bee)</item>
+        <item>🐞 Kepik (Ladybug)</item>
+        <item>🦋 Kupu-kupu (Butterfly)</item>
+        <item>🐾 Default (Default)</item>
+    </string-array>
+</resources>
